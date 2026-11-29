@@ -60,36 +60,30 @@ SCRIPTS_VSP.push(
 ⑥ CTA
 (Complice, avance vers la caméra)
 → « Si toi aussi t'es un peu paumé en ce moment, écris-moi SETTING en DM. »` },
-{ id: "ig3", version: 1, titre: "Mindset Instagram · La peur de se lancer (la dispersion)", texte:
+{ id: "ig3", version: 2, titre: "Mindset Instagram · La peur de se lancer (la dispersion, v2)", texte:
 `TITRE ÉCRAN : POURQUOI T'ARRIVES PAS À TE LANCER
 
 ① HOOK
-(Direct, regard caméra · pause après « pas »)
 → « Si t'arrives pas à te lancer, c'est pas un problème de motivation. »
 → « C'est que tu fais trop de choses en même temps. »
 
 ② LE CONSTAT
-(Posé, un peu frustré · tes mains partent dans tous les sens)
 → « Aujourd'hui, on voit tellement de formations, tellement de trucs sur les réseaux, qu'à un moment donné on est perdu. »
 → « On se pose mille questions, on touche à tout… et au final on avance sur rien. »
 
 ③ MOI
-(Honnête, plus bas · tu te pointes)
 → « Moi, c'était exactement mon problème. J'étais dispersé. »
 → « Je savais même pas sur quoi m'accrocher. »
 
 ④ LE DÉCLIC
-(Le sourire revient · tu lèves un seul doigt)
 → « Et dès que je me suis stabilisé sur une seule chose, tout a commencé à avancer. »
 → « Les choses étaient beaucoup plus alignées avec ce que je voulais. »
 
 ⑤ LE PARADOXE
-(Lent, phrase-clé · pause avant la dernière ligne)
 → « C'est fou, hein. On croit que bosser intelligemment, c'est faire plein de choses en même temps. »
 → « Au final, quand tu fais tout, tu fais rien. Quand tu te consacres à une seule chose, les résultats arrivent. »
 
 ⑥ CTA
-(Complice · avance vers la caméra)
 → « Enregistre ce réel pour le jour où tu te sentiras perdu. »
 → « Et si tu veux savoir sur quoi moi je me suis concentré, écris-moi SETTING en DM. »` }
 );
