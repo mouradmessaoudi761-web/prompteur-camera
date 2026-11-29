@@ -85,5 +85,32 @@ SCRIPTS_VSP.push(
 
 ⑥ CTA
 → « Enregistre ce réel pour le jour où tu te sentiras perdu. »
-→ « Et si tu veux savoir sur quoi moi je me suis concentré, écris-moi SETTING en DM. »` }
+→ « Et si tu veux savoir sur quoi moi je me suis concentré, écris-moi SETTING en DM. »` },
+{ id: "ig4", version: 1, titre: "Mindset Instagram · Consommer, c'est pas avancer", texte:
+`TITRE ÉCRAN : T'AS FAIT COMBIEN D'ACTIONS ?
+
+① HOOK
+→ « T'as regardé 50 vidéos sur comment réussir. »
+→ « T'as fait combien d'actions ? »
+
+② LE PIÈGE
+→ « Des formations, des podcasts, des vidéos de motivation… »
+→ « Sur le moment, t'as l'impression d'avancer. T'as appris un truc, t'es motivé. »
+→ « Et le lendemain ? T'as rien changé. »
+
+③ POURQUOI
+→ « Parce que consommer, c'est confortable. Tu prends aucun risque. »
+→ « Agir, c'est là que t'as peur de te tromper. Donc tu regardes une vidéo de plus. »
+
+④ MOI
+→ « Moi aussi, j'ai fait ça. Je regardais tout, je touchais à tout, j'avançais sur rien. »
+→ « Ce qui a tout changé, c'est quand j'ai choisi une seule chose et que je suis passé à l'action. »
+
+⑤ LA RÈGLE
+→ « Tant que t'as rien envoyé, rien posté, rien testé… t'as rien fait. »
+→ « Une action ratée, ça t'apprend plus que dix vidéos. »
+
+⑥ CTA
+→ « Alors ferme cette vidéo, et fais une action aujourd'hui. »
+→ « Et si tu sais pas laquelle, écris-moi SETTING en DM. »` }
 );
