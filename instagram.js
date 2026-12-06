@@ -113,38 +113,42 @@ SCRIPTS_VSP.push(
 ⑥ CTA
 → « Alors ferme cette vidéo, et fais une action aujourd'hui. »
 → « Et si tu sais pas laquelle, écris-moi SETTING en DM. »` },
-{ id: "ig5", version: 3, titre: "Storytelling Instagram · La vie avant le setting (USA, v3)", texte:
+{ id: "ig5", version: 4, titre: "Storytelling Instagram · La vie avant le setting (USA, v4 dynamique)", texte:
 `Il y a six mois, je me faisais virer aux États-Unis.
 
-Et c'est sûrement la meilleure chose qui me soit arrivée.
+Meilleure chose qui me soit arrivée. Je t'explique.
 
-Le 21 janvier, je décolle pour New York. Au pair. Mon rêve américain commence.
+21 janvier. Je décolle pour New York. Au pair. Le rêve américain.
 
-Au début, c'est un truc de malade. Les gratte-ciel, la neige, cette ville…
+Les gratte-ciel, la neige… un truc de malade.
 
-Sauf que la famille était dure avec moi. Et clairement… la méthode Montessori, c'était pas pour moi.
+Sauf que la famille ? Dure. Très dure.
 
-Deux mois plus tard, je fais ma valise. Direction Atlanta.
+Et la méthode Montessori… clairement, c'était pas pour moi.
 
-Là-bas, je m'occupe d'un enfant avec des besoins particuliers. Et je voyage. Charleston, camping en pleine nature. Las Vegas. Los Angeles.
+Deux mois plus tard : valise. Direction Atlanta.
 
-Je me dis : ça y est, je vis mon rêve.
+Je m'occupe d'un enfant avec des besoins particuliers.
 
-Mais le pire arrive.
+Et je voyage. Charleston, camping. Las Vegas. Los Angeles.
 
-Un jour, gros incident avec la famille. Je me fais virer.
+Là, je me dis : ça y est. Je vis mon rêve.
 
-Le 1er juin, je suis dans l'avion du retour. Sans plan. Sans boulot. Mon rêve vient de s'arrêter.
+Et là… gros incident avec la famille.
 
-Et là, j'avais deux choix. Retourner dans le salariat… ou construire autre chose.
+Viré.
 
-J'ai choisi. En juin, je découvre le setting. Je me forme. Je m'accroche.
+1er juin. Avion du retour. Pas de plan. Pas de boulot.
 
-Aujourd'hui, c'est mon métier.
+Mon rêve américain ? Terminé.
 
-Ce que j'ai compris ? Quand ta vie s'écroule, c'est souvent qu'autre chose est en train d'arriver.
+Deux options : retourner dans le salariat… ou construire autre chose.
 
-Si toi aussi t'as vécu des galères avant de changer de vie, écris-moi en DM. On se raconte nos pires anecdotes.
+J'ai choisi. Le setting.
 
-Ça se trouve, t'es au début d'un gros changement.` }
+Je me forme, je m'accroche, et aujourd'hui, c'est mon métier.
+
+Ce que j'ai compris : quand ta vie s'écroule, c'est que quelque chose de plus grand arrive.
+
+T'as vécu des galères avant de changer de vie ? Écris-moi en DM. On se raconte nos pires anecdotes.` }
 );
