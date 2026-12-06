@@ -113,40 +113,36 @@ SCRIPTS_VSP.push(
 ⑥ CTA
 → « Alors ferme cette vidéo, et fais une action aujourd'hui. »
 → « Et si tu sais pas laquelle, écris-moi SETTING en DM. »` },
-{ id: "ig5", version: 2, titre: "Storytelling Instagram · La vie avant le setting (USA, v2)", texte:
-`Le 21 janvier, je décolle pour les États-Unis. Je pars vivre mon rêve américain.
+{ id: "ig5", version: 3, titre: "Storytelling Instagram · La vie avant le setting (USA, v3)", texte:
+`Il y a six mois, je me faisais virer aux États-Unis.
 
-Le 1er juin, je reprends l'avion pour la France. Sans plan. Sans boulot.
+Et c'est sûrement la meilleure chose qui me soit arrivée.
 
-Laisse-moi te raconter ce qui s'est passé entre les deux.
+Le 21 janvier, je décolle pour New York. Au pair. Mon rêve américain commence.
 
-J'arrive à New York, au pair dans une famille. Les gratte-ciel, la neige, cette ville… franchement, c'était un truc de malade.
+Au début, c'est un truc de malade. Les gratte-ciel, la neige, cette ville…
 
-Mais très vite, la réalité me rattrape. La famille était dure avec moi. Et clairement… la méthode Montessori, c'était pas fait pour moi.
+Sauf que la famille était dure avec moi. Et clairement… la méthode Montessori, c'était pas pour moi.
 
-Au bout de deux mois, je prends ma valise, et je change de famille.
+Deux mois plus tard, je fais ma valise. Direction Atlanta.
 
-Direction Atlanta.
+Là-bas, je m'occupe d'un enfant avec des besoins particuliers. Et je voyage. Charleston, camping en pleine nature. Las Vegas. Los Angeles.
 
-Là-bas, je m'occupe d'un enfant avec des besoins particuliers. Et honnêtement, ça m'a appris la patience comme jamais.
+Je me dis : ça y est, je vis mon rêve.
 
-Entre deux semaines, je voyage. Charleston, camping en pleine nature. Las Vegas. Los Angeles.
+Mais le pire arrive.
 
-Je me dis : ça y est. Je vis mon rêve.
+Un jour, gros incident avec la famille. Je me fais virer.
 
-Et puis un jour… gros incident avec la famille.
+Le 1er juin, je suis dans l'avion du retour. Sans plan. Sans boulot. Mon rêve vient de s'arrêter.
 
-Je me fais virer.
+Et là, j'avais deux choix. Retourner dans le salariat… ou construire autre chose.
 
-Du jour au lendemain, mon rêve américain s'arrêtait.
+J'ai choisi. En juin, je découvre le setting. Je me forme. Je m'accroche.
 
-Je me retrouve dans l'avion du retour, à regarder par le hublot, en me demandant ce que j'allais faire de ma vie.
+Aujourd'hui, c'est mon métier.
 
-Une chose était sûre : je voulais pas revenir dans le salariat.
-
-Alors en juin, je découvre le setting. Je me forme, je m'accroche. Et aujourd'hui, c'est mon métier.
-
-Avec le recul, cette galère, c'était le début de tout. Parce que souvent, quand ta vie s'écroule, c'est qu'autre chose est en train d'arriver.
+Ce que j'ai compris ? Quand ta vie s'écroule, c'est souvent qu'autre chose est en train d'arriver.
 
 Si toi aussi t'as vécu des galères avant de changer de vie, écris-moi en DM. On se raconte nos pires anecdotes.
 
