@@ -112,5 +112,45 @@ SCRIPTS_VSP.push(
 
 ⑥ CTA
 → « Alors ferme cette vidéo, et fais une action aujourd'hui. »
-→ « Et si tu sais pas laquelle, écris-moi SETTING en DM. »` }
+→ « Et si tu sais pas laquelle, écris-moi SETTING en DM. »` },
+{ id: "ig5", version: 1, titre: "Storytelling Instagram · La vie avant le setting (USA)", texte:
+`TITRE ÉCRAN : MON RÊVE AMÉRICAIN
+
+① HOOK
+→ « Le 21 janvier, je décolle pour vivre mon rêve américain. »
+→ « Le 1er juin, je rentre en France. Je te raconte. »
+
+② NEW YORK
+→ « J'arrive à New York, au pair dans une famille. »
+→ « Franchement, au début, c'était un truc de malade. »
+
+③ LA PREMIÈRE FAMILLE
+→ « Mais très vite, la famille était dure avec moi. »
+→ « Et clairement… la méthode Montessori, c'était pas fait pour moi. »
+→ « Au bout de deux mois, je change de famille. »
+
+④ ATLANTA
+→ « Direction Atlanta. »
+→ « Je m'occupe d'un enfant avec des besoins particuliers. Une expérience qui m'a énormément appris. »
+
+⑤ LE RÊVE
+→ « Et entre deux semaines, je voyage. »
+→ « Charleston, camping en pleine nature. Las Vegas. Los Angeles. »
+→ « Je vis mon rêve. »
+
+⑥ LA CHUTE
+→ « Et puis un jour, gros incident avec la famille. »
+→ « Je me fais virer. »
+→ « Du jour au lendemain, mon rêve américain s'arrêtait. »
+
+⑦ LE RETOUR
+→ « Le 1er juin, je reprends l'avion pour la France. Sans plan, sans boulot. »
+
+⑧ LE DÉCLIC
+→ « Mais une chose était sûre : je voulais pas revenir dans le salariat. »
+→ « En juin, je découvre le setting. »
+
+⑨ AUJOURD'HUI
+→ « Aujourd'hui, c'est mon métier, et j'aide les autres à se lancer. »
+→ « Si toi aussi tu veux changer de vie, écris-moi SETTING en DM. »` }
 );
