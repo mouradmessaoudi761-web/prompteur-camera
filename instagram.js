@@ -113,7 +113,7 @@ SCRIPTS_VSP.push(
 ⑥ CTA
 → « Alors ferme cette vidéo, et fais une action aujourd'hui. »
 → « Et si tu sais pas laquelle, écris-moi SETTING en DM. »` },
-{ id: "ig5", version: 4, titre: "Storytelling Instagram · La vie avant le setting (USA, v4 dynamique)", texte:
+{ id: "ig5", version: 5, titre: "Storytelling Instagram · La vie avant le setting (USA, v5)", texte:
 `Il y a six mois, je me faisais virer aux États-Unis.
 
 Meilleure chose qui me soit arrivée. Je t'explique.
@@ -146,9 +146,7 @@ Deux options : retourner dans le salariat… ou construire autre chose.
 
 J'ai choisi. Le setting.
 
-Je me forme, je m'accroche, et aujourd'hui, c'est mon métier.
+Six mois plus tard, je fais mes premiers closings.
 
-Ce que j'ai compris : quand ta vie s'écroule, c'est que quelque chose de plus grand arrive.
-
-T'as vécu des galères avant de changer de vie ? Écris-moi en DM. On se raconte nos pires anecdotes.` }
+Comment j'en suis arrivé là ? Écris-moi « USA » en DM, je te raconte tout.` }
 );
