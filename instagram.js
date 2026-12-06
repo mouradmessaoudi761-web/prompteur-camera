@@ -113,44 +113,42 @@ SCRIPTS_VSP.push(
 ⑥ CTA
 → « Alors ferme cette vidéo, et fais une action aujourd'hui. »
 → « Et si tu sais pas laquelle, écris-moi SETTING en DM. »` },
-{ id: "ig5", version: 1, titre: "Storytelling Instagram · La vie avant le setting (USA)", texte:
-`TITRE ÉCRAN : MON RÊVE AMÉRICAIN
+{ id: "ig5", version: 2, titre: "Storytelling Instagram · La vie avant le setting (USA, v2)", texte:
+`Le 21 janvier, je décolle pour les États-Unis. Je pars vivre mon rêve américain.
 
-① HOOK
-→ « Le 21 janvier, je décolle pour vivre mon rêve américain. »
-→ « Le 1er juin, je rentre en France. Je te raconte. »
+Le 1er juin, je reprends l'avion pour la France. Sans plan. Sans boulot.
 
-② NEW YORK
-→ « J'arrive à New York, au pair dans une famille. »
-→ « Franchement, au début, c'était un truc de malade. »
+Laisse-moi te raconter ce qui s'est passé entre les deux.
 
-③ LA PREMIÈRE FAMILLE
-→ « Mais très vite, la famille était dure avec moi. »
-→ « Et clairement… la méthode Montessori, c'était pas fait pour moi. »
-→ « Au bout de deux mois, je change de famille. »
+J'arrive à New York, au pair dans une famille. Les gratte-ciel, la neige, cette ville… franchement, c'était un truc de malade.
 
-④ ATLANTA
-→ « Direction Atlanta. »
-→ « Je m'occupe d'un enfant avec des besoins particuliers. Une expérience qui m'a énormément appris. »
+Mais très vite, la réalité me rattrape. La famille était dure avec moi. Et clairement… la méthode Montessori, c'était pas fait pour moi.
 
-⑤ LE RÊVE
-→ « Et entre deux semaines, je voyage. »
-→ « Charleston, camping en pleine nature. Las Vegas. Los Angeles. »
-→ « Je vis mon rêve. »
+Au bout de deux mois, je prends ma valise, et je change de famille.
 
-⑥ LA CHUTE
-→ « Et puis un jour, gros incident avec la famille. »
-→ « Je me fais virer. »
-→ « Du jour au lendemain, mon rêve américain s'arrêtait. »
+Direction Atlanta.
 
-⑦ LE RETOUR
-→ « Le 1er juin, je reprends l'avion pour la France. Sans plan, sans boulot. »
+Là-bas, je m'occupe d'un enfant avec des besoins particuliers. Et honnêtement, ça m'a appris la patience comme jamais.
 
-⑧ LE DÉCLIC
-→ « Mais une chose était sûre : je voulais pas revenir dans le salariat. »
-→ « En juin, je découvre le setting. »
+Entre deux semaines, je voyage. Charleston, camping en pleine nature. Las Vegas. Los Angeles.
 
-⑨ AUJOURD'HUI
-→ « Aujourd'hui, c'est mon métier, et j'aide les autres à se lancer. »
-→ « Si toi aussi tu veux changer de vie, écris-moi SETTING en DM. »` }
+Je me dis : ça y est. Je vis mon rêve.
+
+Et puis un jour… gros incident avec la famille.
+
+Je me fais virer.
+
+Du jour au lendemain, mon rêve américain s'arrêtait.
+
+Je me retrouve dans l'avion du retour, à regarder par le hublot, en me demandant ce que j'allais faire de ma vie.
+
+Une chose était sûre : je voulais pas revenir dans le salariat.
+
+Alors en juin, je découvre le setting. Je me forme, je m'accroche. Et aujourd'hui, c'est mon métier.
+
+Avec le recul, cette galère, c'était le début de tout. Parce que souvent, quand ta vie s'écroule, c'est qu'autre chose est en train d'arriver.
+
+Si toi aussi t'as vécu des galères avant de changer de vie, écris-moi en DM. On se raconte nos pires anecdotes.
+
+Ça se trouve, t'es au début d'un gros changement.` }
 );
