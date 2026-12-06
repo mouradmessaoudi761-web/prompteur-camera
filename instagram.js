@@ -113,38 +113,38 @@ SCRIPTS_VSP.push(
 ⑥ CTA
 → « Alors ferme cette vidéo, et fais une action aujourd'hui. »
 → « Et si tu sais pas laquelle, écris-moi SETTING en DM. »` },
-{ id: "ig5", version: 5, titre: "Storytelling Instagram · La vie avant le setting (USA, v5)", texte:
-`Il y a six mois, je me faisais virer aux États-Unis.
+{ id: "ig5", version: 6, titre: "Storytelling Instagram · La vie avant le setting (USA, v6 tes mots)", texte:
+`Il y a six mois, je me faisais virer des États-Unis.
 
-Meilleure chose qui me soit arrivée. Je t'explique.
+Franchement, c'est la meilleure chose qui me soit arrivée. Je t'explique.
 
-21 janvier. Je décolle pour New York. Au pair. Le rêve américain.
+Le 21 janvier 2026, je décolle pour New York en tant qu'au pair.
 
-Les gratte-ciel, la neige… un truc de malade.
+Là, c'était le rêve américain. Les gratte-ciel, les gens, les mentalités, les opportunités.
 
-Sauf que la famille ? Dure. Très dure.
+Il y avait un problème dans tout ça : la famille était trop dure avec moi.
 
-Et la méthode Montessori… clairement, c'était pas pour moi.
+Et franchement, la méthode Montessori… clairement, c'était pas fait pour moi.
 
-Deux mois plus tard : valise. Direction Atlanta.
+Deux mois plus tard, je fais mes valises. Direction Atlanta. Bam, rematch.
 
 Je m'occupe d'un enfant avec des besoins particuliers.
 
-Et je voyage. Charleston, camping. Las Vegas. Los Angeles.
+Et je voyage. Charleston, le camping, Las Vegas, Los Angeles.
 
-Là, je me dis : ça y est. Je vis mon rêve.
+Là, je me dis : ça y est, c'est bon, je vis mon rêve.
 
-Et là… gros incident avec la famille.
+Mais il y a un gros incident dans la famille.
 
-Viré.
+Je me fais virer.
 
-1er juin. Avion du retour. Pas de plan. Pas de boulot.
+1er juin. Avion de retour sur Paris. Pas de plan. Pas de boulot.
 
-Mon rêve américain ? Terminé.
+Mon rêve américain, dans tout ça ? Terminé.
 
-Deux options : retourner dans le salariat… ou construire autre chose.
+Deux options s'offraient à moi : retourner dans le salariat, ou construire autre chose.
 
-J'ai choisi. Le setting.
+J'ai choisi le setting.
 
 Six mois plus tard, je fais mes premiers closings.
 
