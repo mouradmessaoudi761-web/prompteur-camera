@@ -148,5 +148,25 @@ J'ai choisi le setting.
 
 Six mois plus tard, je fais mes premiers closings.
 
-Comment j'en suis arrivé là ? Écris-moi « USA » en DM, je te raconte tout.` }
+Comment j'en suis arrivé là ? Écris-moi « USA » en DM, je te raconte tout.` },
+{ id: "ig6", version: 1, titre: "Mindset Instagram · Le syndrome de l'objet brillant", texte:
+`T'as pas un problème de motivation. T'as le syndrome de l'objet brillant.
+
+Tu commences un truc, t'es à fond.
+
+Puis ça devient dur, ça devient répétitif.
+
+Et là, comme par hasard, tu tombes sur une nouvelle idée. Plus belle. Plus simple.
+
+Alors tu lâches tout, et tu repars de zéro.
+
+Le problème, c'est pas ton idée. C'est que tu pars toujours au moment où ça devient difficile.
+
+La prochaine fois, pose-toi une seule question : si mon projet actuel marchait bien, est-ce que cette idée m'attirerait encore ?
+
+Si c'est non, c'est pas une opportunité. C'est une fuite.
+
+Alors choisis un projet. Donne-lui 90 jours. Et note tout le reste dans une liste.
+
+Dis-moi en commentaire : t'as combien de projets en cours, là ?` }
 );
