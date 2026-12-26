@@ -168,5 +168,23 @@ Si c'est non, c'est pas une opportunité. C'est une fuite.
 
 Alors choisis un projet. Donne-lui 90 jours. Et note tout le reste dans une liste.
 
-Dis-moi en commentaire : t'as combien de projets en cours, là ?` }
+Dis-moi en commentaire : t'as combien de projets en cours, là ?` },
+{ id: "ig7", version: 1, titre: "Relations Instagram · 3 signes que quelqu'un te respecte", texte:
+`Trois signes que quelqu’un te respecte vraiment, et le dernier, on l’oublie toujours.
+
+Premier signe, il t’écoute sans te couper.
+
+Tu parles, il ne prépare pas sa réponse, il t’écoute pour comprendre, pas pour répondre.
+
+Deuxième signe, il te laisse le temps de décider.
+
+Il ne te met pas la pression, parce que quelqu’un qui te respecte n’a pas peur que tu réfléchisses.
+
+Troisième signe, il reconnaît tes efforts sans rien te demander derrière.
+
+Un merci précis, un je vois ce que tu fais, ça coûte rien, mais ça change tout dans une relation.
+
+Au fond, les gens n’oublient pas ce que tu leur as dit, ils oublient jamais comment tu les as fait se sentir.
+
+Moi, je parle chaque jour de relations humaines et d’opportunités, alors si ça t’intéresse, abonne-toi.` }
 );
