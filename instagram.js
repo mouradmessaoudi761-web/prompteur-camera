@@ -187,14 +187,16 @@ Un merci précis, un je vois ce que tu fais, ça coûte rien, mais ça change to
 Au fond, les gens n’oublient pas ce que tu leur as dit, ils oublient jamais comment tu les as fait se sentir.
 
 Moi, je parle chaque jour de relations humaines et d’opportunités, alors si ça t’intéresse, abonne-toi.` },
-{ id: "ig8", version: 1, titre: "Mindset Instagram · Reconnaissance", texte:
-`Il y aura toujours quelqu'un qui a plus que toi.
+{ id: "ig8", version: 2, titre: "Mindset Instagram · Reconnaissance", texte:
+`Vous savez c'est quoi, le secret de la vie ?
 
-On veut toujours plus, toujours plus, et c'est ça le piège.
+Soyez reconnaissants.
 
-Parce qu'il y aura aussi toujours pire que ta situation.
+C'est con, hein ? Mais commencez à être reconnaissants, et plein de choses vont changer. La vie va bien vous le rendre.
 
-Alors le secret, c'est ça : soyez reconnaissants pour les petites choses.
+On a tous des problèmes. Mais on veut toujours plus, toujours plus, et c'est ça le piège.
+
+Soyez reconnaissants pour les petites choses.
 
 L'imam nous l'a rappelé récemment : soyez reconnaissants envers votre Seigneur.
 
