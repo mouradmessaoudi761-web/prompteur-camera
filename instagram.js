@@ -186,5 +186,25 @@ Un merci précis, un je vois ce que tu fais, ça coûte rien, mais ça change to
 
 Au fond, les gens n’oublient pas ce que tu leur as dit, ils oublient jamais comment tu les as fait se sentir.
 
-Moi, je parle chaque jour de relations humaines et d’opportunités, alors si ça t’intéresse, abonne-toi.` }
+Moi, je parle chaque jour de relations humaines et d’opportunités, alors si ça t’intéresse, abonne-toi.` },
+{ id: "ig8", version: 1, titre: "Mindset Instagram · Reconnaissance", texte:
+`Il y aura toujours quelqu'un qui a plus que toi.
+
+On veut toujours plus, toujours plus, et c'est ça le piège.
+
+Parce qu'il y aura aussi toujours pire que ta situation.
+
+Alors le secret, c'est ça : soyez reconnaissants pour les petites choses.
+
+L'imam nous l'a rappelé récemment : soyez reconnaissants envers votre Seigneur.
+
+Profitez de vos proches, s'ils sont encore là. Envoyez-leur un message, ça fait du bien.
+
+La vie va super vite. J'ai 25 ans, et je n'ai aucun regret, parce que je suis reconnaissant.
+
+Alors kiffez votre vie. Commencez maintenant.
+
+Oui, oser, ça fait peur. C'est normal, je suis passé par là.
+
+Mais allez-y. On s'en fout des gens. Allez-y.` }
 );
