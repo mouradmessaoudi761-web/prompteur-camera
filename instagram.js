@@ -187,26 +187,26 @@ Un merci précis, un je vois ce que tu fais, ça coûte rien, mais ça change to
 Au fond, les gens n’oublient pas ce que tu leur as dit, ils oublient jamais comment tu les as fait se sentir.
 
 Moi, je parle chaque jour de relations humaines et d’opportunités, alors si ça t’intéresse, abonne-toi.` },
-{ id: "ig8", version: 2, titre: "Mindset Instagram · Reconnaissance", texte:
+{ id: "ig8", version: 3, titre: "Mindset Instagram · Reconnaissance", texte:
 `Vous savez c'est quoi, le secret de la vie ?
 
 Soyez reconnaissants.
 
-C'est con, hein ? Mais commencez à être reconnaissants, et plein de choses vont changer. La vie va bien vous le rendre.
+C'est con, hein ? Et pourtant.
 
-On a tous des problèmes. Mais on veut toujours plus, toujours plus, et c'est ça le piège.
+Ce matin, vous avez ouvert les yeux. Quelqu'un, cette nuit, ne les a pas rouverts.
 
-Soyez reconnaissants pour les petites choses.
+Vos proches sont encore là ? Il y en a qui donneraient tout pour entendre une voix, juste une dernière fois.
 
-L'imam nous l'a rappelé récemment : soyez reconnaissants envers votre Seigneur.
+Et nous, on se plaint. On veut toujours plus. C'est ça, le piège.
 
-Profitez de vos proches, s'ils sont encore là. Envoyez-leur un message, ça fait du bien.
+Dans le Coran, il y a une promesse : si vous êtes reconnaissants, J'augmenterai mes bienfaits pour vous.
 
-La vie va super vite. J'ai 25 ans, et je n'ai aucun regret, parce que je suis reconnaissant.
+Nous, on attend d'avoir plus pour dire merci. Alors que c'est l'inverse.
 
-Alors kiffez votre vie. Commencez maintenant.
+La vie va super vite. J'ai 25 ans, et aucun regret, parce que je suis reconnaissant.
 
-Oui, oser, ça fait peur. C'est normal, je suis passé par là.
+Alors aujourd'hui, envoyez un message à quelqu'un que vous aimez. Un seul mot : merci.
 
-Mais allez-y. On s'en fout des gens. Allez-y.` }
+N'attendez pas de perdre pour être reconnaissants.` }
 );
