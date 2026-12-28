@@ -187,7 +187,31 @@ Un merci précis, un je vois ce que tu fais, ça coûte rien, mais ça change to
 Au fond, les gens n’oublient pas ce que tu leur as dit, ils oublient jamais comment tu les as fait se sentir.
 
 Moi, je parle chaque jour de relations humaines et d’opportunités, alors si ça t’intéresse, abonne-toi.` },
-{ id: "ig8", version: 3, titre: "Mindset Instagram · Reconnaissance", texte:
+{ id: "ig8", version: 4, titre: "Mindset Instagram · Reconnaissance", texte:
+`Le secret de la réussite ? Soyez reconnaissants.
+
+Si vous êtes reconnaissants de toutes les choses que la vie vous donne, vous avez déjà gagné. Clairement.
+
+Des fois, c'est chiant. Parce que l'humain est né insatisfait.
+
+Et c'est normal, c'est dans sa nature.
+
+Mais il ne faut pas tomber dans ce piège-là. Parce qu'après, on n'est jamais heureux.
+
+Alors soyez satisfaits. Soyez reconnaissants de ce que vous avez, de ce que la vie vous donne.
+
+Et je vous jure que la vie va vous le rendre. De la meilleure des manières.
+
+Je vous dis la vérité.
+
+Soyez reconnaissants. Arrêtez de vous plaindre.
+
+Oui, c'est chiant. On a tous des difficultés. C'est comme ça.
+
+Mais ça va le faire.
+
+Bisous.` },
+{ id: "ig9", version: 1, titre: "Mindset Instagram · Reconnaissance (ancienne version)", texte:
 `Vous savez c'est quoi, le secret de la vie ?
 
 Soyez reconnaissants.
