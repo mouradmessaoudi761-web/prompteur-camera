@@ -160,10 +160,7 @@ input[type="range"] { accent-color: var(--corail); width: 100%; }
   <div id="liste-prises"></div>
 </section>
 
-<script src="vsp.js"></script>
-<script src="setting.js"></script>
-<script src="formation.js"></script>
-<script src="instagram.js"></script>
+<script src="scripts.js"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const CLE = "messacademy-prompteur-camera-v1";
@@ -179,8 +176,11 @@ etat.scripts = etat.scripts.filter((x) => !(/^v\d+$/.test(x.id) && (!x.texte.tri
 if (!etat.versions) etat.versions = {};
 // retire les scripts fournis qui n'existent plus (ex. l'ancienne partie « questions »)
 (typeof SCRIPTS_RETIRES !== "undefined" ? SCRIPTS_RETIRES : []).forEach((id) => {
+  // copie de sécurité sur l'appareil : le script retiré, avec tes modifications éventuelles
+  const retire = etat.scripts.find((x) => x.id === id);
+  if (retire) (etat.corbeille = etat.corbeille || []).push(retire);
   etat.scripts = etat.scripts.filter((x) => x.id !== id);
-  if (etat.actif === id) etat.actif = etat.scripts[0].id;
+  if (etat.actif === id) etat.actif = "";
 });
 (typeof SCRIPTS_VSP !== "undefined" ? SCRIPTS_VSP : []).forEach((sc) => {
   const deja = etat.scripts.find((x) => x.id === sc.id);
